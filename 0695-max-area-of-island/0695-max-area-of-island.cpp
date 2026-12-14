@@ -8,6 +8,8 @@ public:
         q.push({row,col});
         vis[row][col]=1;
         int area=0;
+        vector<int> delrow={-1,0,1,0};
+        vector<int> delcol={0,1,0,-1};
         while(!q.empty()){
             auto it=q.front();
             int row1=it.first;
