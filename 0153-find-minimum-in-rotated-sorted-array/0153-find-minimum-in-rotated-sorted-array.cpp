@@ -4,9 +4,9 @@ public:
         int n=nums.size();
         int low=0;
         int high=n-1;
-        if(n==1){
-            return nums[0];
-        }
+        // if(n==1){
+        //     return nums[0];
+        // }
         int min1=INT_MAX;
         while(low<=high){
             int mid=low+(high-low)/2;
