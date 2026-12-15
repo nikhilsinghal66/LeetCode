@@ -27,6 +27,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0189-rotate-array](https://github.com/nikhilsinghal66/LeetCode/tree/master/0189-rotate-array) |
 | [0198-house-robber](https://github.com/nikhilsinghal66/LeetCode/tree/master/0198-house-robber) |
 | [0200-number-of-islands](https://github.com/nikhilsinghal66/LeetCode/tree/master/0200-number-of-islands) |
+| [0213-house-robber-ii](https://github.com/nikhilsinghal66/LeetCode/tree/master/0213-house-robber-ii) |
 | [0229-majority-element-ii](https://github.com/nikhilsinghal66/LeetCode/tree/master/0229-majority-element-ii) |
 | [0283-move-zeroes](https://github.com/nikhilsinghal66/LeetCode/tree/master/0283-move-zeroes) |
 | [0287-find-the-duplicate-number](https://github.com/nikhilsinghal66/LeetCode/tree/master/0287-find-the-duplicate-number) |
@@ -55,6 +56,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0070-climbing-stairs](https://github.com/nikhilsinghal66/LeetCode/tree/master/0070-climbing-stairs) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/nikhilsinghal66/LeetCode/tree/master/0121-best-time-to-buy-and-sell-stock) |
 | [0198-house-robber](https://github.com/nikhilsinghal66/LeetCode/tree/master/0198-house-robber) |
+| [0213-house-robber-ii](https://github.com/nikhilsinghal66/LeetCode/tree/master/0213-house-robber-ii) |
 | [0322-coin-change](https://github.com/nikhilsinghal66/LeetCode/tree/master/0322-coin-change) |
 | [0746-min-cost-climbing-stairs](https://github.com/nikhilsinghal66/LeetCode/tree/master/0746-min-cost-climbing-stairs) |
 | [1137-n-th-tribonacci-number](https://github.com/nikhilsinghal66/LeetCode/tree/master/1137-n-th-tribonacci-number) |
