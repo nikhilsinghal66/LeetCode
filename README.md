@@ -21,6 +21,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0056-merge-intervals](https://github.com/nikhilsinghal66/LeetCode/tree/master/0056-merge-intervals) |
 | [0074-search-a-2d-matrix](https://github.com/nikhilsinghal66/LeetCode/tree/master/0074-search-a-2d-matrix) |
 | [0075-sort-colors](https://github.com/nikhilsinghal66/LeetCode/tree/master/0075-sort-colors) |
+| [0079-word-search](https://github.com/nikhilsinghal66/LeetCode/tree/master/0079-word-search) |
 | [0088-merge-sorted-array](https://github.com/nikhilsinghal66/LeetCode/tree/master/0088-merge-sorted-array) |
 | [0090-subsets-ii](https://github.com/nikhilsinghal66/LeetCode/tree/master/0090-subsets-ii) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/nikhilsinghal66/LeetCode/tree/master/0121-best-time-to-buy-and-sell-stock) |
@@ -115,6 +116,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0037-sudoku-solver](https://github.com/nikhilsinghal66/LeetCode/tree/master/0037-sudoku-solver) |
 | [0048-rotate-image](https://github.com/nikhilsinghal66/LeetCode/tree/master/0048-rotate-image) |
 | [0074-search-a-2d-matrix](https://github.com/nikhilsinghal66/LeetCode/tree/master/0074-search-a-2d-matrix) |
+| [0079-word-search](https://github.com/nikhilsinghal66/LeetCode/tree/master/0079-word-search) |
 | [0200-number-of-islands](https://github.com/nikhilsinghal66/LeetCode/tree/master/0200-number-of-islands) |
 | [0417-pacific-atlantic-water-flow](https://github.com/nikhilsinghal66/LeetCode/tree/master/0417-pacific-atlantic-water-flow) |
 | [0695-max-area-of-island](https://github.com/nikhilsinghal66/LeetCode/tree/master/0695-max-area-of-island) |
@@ -186,6 +188,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0003-longest-substring-without-repeating-characters](https://github.com/nikhilsinghal66/LeetCode/tree/master/0003-longest-substring-without-repeating-characters) |
+| [0079-word-search](https://github.com/nikhilsinghal66/LeetCode/tree/master/0079-word-search) |
 | [0299-bulls-and-cows](https://github.com/nikhilsinghal66/LeetCode/tree/master/0299-bulls-and-cows) |
 | [0842-split-array-into-fibonacci-sequence](https://github.com/nikhilsinghal66/LeetCode/tree/master/0842-split-array-into-fibonacci-sequence) |
 | [3499-maximize-active-section-with-trade-i](https://github.com/nikhilsinghal66/LeetCode/tree/master/3499-maximize-active-section-with-trade-i) |
@@ -240,6 +243,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0040-combination-sum-ii](https://github.com/nikhilsinghal66/LeetCode/tree/master/0040-combination-sum-ii) |
 | [0046-permutations](https://github.com/nikhilsinghal66/LeetCode/tree/master/0046-permutations) |
 | [0051-n-queens](https://github.com/nikhilsinghal66/LeetCode/tree/master/0051-n-queens) |
+| [0079-word-search](https://github.com/nikhilsinghal66/LeetCode/tree/master/0079-word-search) |
 | [0090-subsets-ii](https://github.com/nikhilsinghal66/LeetCode/tree/master/0090-subsets-ii) |
 | [0842-split-array-into-fibonacci-sequence](https://github.com/nikhilsinghal66/LeetCode/tree/master/0842-split-array-into-fibonacci-sequence) |
 ## Simulation
@@ -249,6 +253,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Depth-First Search
 |  |
 | ------- |
+| [0079-word-search](https://github.com/nikhilsinghal66/LeetCode/tree/master/0079-word-search) |
 | [0200-number-of-islands](https://github.com/nikhilsinghal66/LeetCode/tree/master/0200-number-of-islands) |
 | [0207-course-schedule](https://github.com/nikhilsinghal66/LeetCode/tree/master/0207-course-schedule) |
 | [0210-course-schedule-ii](https://github.com/nikhilsinghal66/LeetCode/tree/master/0210-course-schedule-ii) |
