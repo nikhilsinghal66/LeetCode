@@ -1,26 +1,16 @@
-#include<bits/stdc++.h>
-using namespace std;
 class Solution {
 public:
     void nextPermutation(vector<int>& nums) {
-        int n=nums.size();
-        int storeIndex=-1;
-        for(int i=n-2;i>=0;i--){
-            if(nums[i]<nums[i+1]){
-                storeIndex=i;
-                break;
-            }
+        int n = nums.size();
+        int i=n-2;
+        while(i>=0 && nums[i]>=nums[i+1]){
+            i--;
         }
-        if(storeIndex==-1){
-            reverse(nums.begin(),nums.end());
-            return;
+        int j=n-1;
+        while(i>=0 && nums[i]>= nums[j] ){
+            j--;
         }
-        for(int i=n-1;i>=0;i--){
-            if(nums[i]>nums[storeIndex]){
-                swap(nums[i],nums[storeIndex]);
-                break;
-            }
-        }
-        reverse(nums.begin() + storeIndex+1,nums.end());
+        if(i>=0) swap(nums[i],nums[j]);
+        reverse(nums.begin()+i+1,nums.end());
     }
 };
