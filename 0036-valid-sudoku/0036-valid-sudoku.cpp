@@ -1,56 +1,62 @@
 class Solution {
 public:
-    bool f(int row,int col,vector<vector<char>> &board){
-        set<char> st;
-        for(int i=0;i<3;i++){
-            for(int j=0;j<3;j++){
-                if(board[row+i][col+j]!='.' && st.find(board[row+i][col+j])!=st.end()){
+    bool check_box(int row,int col , vector<vector<char>> &board){
+        unordered_map<char,int> mpp;
+        int r=row*3+3;
+        int c=col*3+3;
+        for(int i=row*3;i<r;i++){
+            for(int j=col*3;j<c;j++){
+                if(board[i][j]!='.' && mpp.find(board[i][j])!=mpp.end()){
                     return false;
                 }
-                else{
-                    st.insert(board[row+i][col+j]);
-                }
+                mpp[board[i][j]]++;
             }
         }
         return true;
     }
 
+    bool check_col(int row,int col,vector<vector<char>> &board){
+        unordered_map<char,int> mpp;
+        for(int i=0;i<row;i++){
+            if(board[i][col]!='.' && mpp.find(board[i][col])!=mpp.end()){
+                return false;
+            }
+            mpp[board[i][col]]++;
+        }
+        return true;
+    }
+    bool check_row(int row,int col,vector<vector<char>> &board){
+        unordered_map<char,int> mpp;
+        for(int i=0;i<col;i++){
+            if(board[row][i]!='.' && mpp.find(board[row][i])!=mpp.end()){
+                return false;
+            }
+            mpp[board[row][i]]++;
+        }
+        return true;
+    }
+
     bool isValidSudoku(vector<vector<char>>& board) {
-        int n=board.size();
-        int m=board[0].size();
+        int n = board.size();
+        int m = board[0].size();
         for(int i=0;i<n;i++){
-            set<char> st;
-            for(int j=0;j<m;j++){
-                if(board[i][j]!='.' &&  st.find(board[i][j])!=st.end()){
-                    return false;
-                }
-                else{
-                    st.insert(board[i][j]);
-                }
+            if(!check_row(i,m,board)){
+                return false;
             }
         }
-        for(int i=0;i<m;i++){
-            set<char> st;
-            for(int j=0;j<n;j++){
-                if(board[j][i]!='.' && st.find(board[j][i])!=st.end()){
-                    return false;
-                }
-                else{
-                    st.insert(board[j][i]);
-                }
+        for(int j=0;j<m;j++){
+            if(!check_col(n,j,board)){
+                return false;
             }
         }
-        vector<int> delrow={0,3,6};
-        vector<int> delcol={0,3,6};
+        //3x3 check...
         for(int i=0;i<3;i++){
             for(int j=0;j<3;j++){
-                int row=delrow[i];
-                int col=delcol[j];
-                if(f(row,col,board)==false){
+                if(!check_box(i,j,board)){
                     return false;
                 }
             }
         }
-        return true; 
+        return true;
     }
 };
