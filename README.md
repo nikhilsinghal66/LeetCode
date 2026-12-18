@@ -45,6 +45,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0455-assign-cookies](https://github.com/nikhilsinghal66/LeetCode/tree/master/0455-assign-cookies) |
 | [0485-max-consecutive-ones](https://github.com/nikhilsinghal66/LeetCode/tree/master/0485-max-consecutive-ones) |
 | [0493-reverse-pairs](https://github.com/nikhilsinghal66/LeetCode/tree/master/0493-reverse-pairs) |
+| [0494-target-sum](https://github.com/nikhilsinghal66/LeetCode/tree/master/0494-target-sum) |
 | [0518-coin-change-ii](https://github.com/nikhilsinghal66/LeetCode/tree/master/0518-coin-change-ii) |
 | [0540-single-element-in-a-sorted-array](https://github.com/nikhilsinghal66/LeetCode/tree/master/0540-single-element-in-a-sorted-array) |
 | [0542-01-matrix](https://github.com/nikhilsinghal66/LeetCode/tree/master/0542-01-matrix) |
@@ -76,6 +77,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0213-house-robber-ii](https://github.com/nikhilsinghal66/LeetCode/tree/master/0213-house-robber-ii) |
 | [0322-coin-change](https://github.com/nikhilsinghal66/LeetCode/tree/master/0322-coin-change) |
 | [0416-partition-equal-subset-sum](https://github.com/nikhilsinghal66/LeetCode/tree/master/0416-partition-equal-subset-sum) |
+| [0494-target-sum](https://github.com/nikhilsinghal66/LeetCode/tree/master/0494-target-sum) |
 | [0518-coin-change-ii](https://github.com/nikhilsinghal66/LeetCode/tree/master/0518-coin-change-ii) |
 | [0542-01-matrix](https://github.com/nikhilsinghal66/LeetCode/tree/master/0542-01-matrix) |
 | [0746-min-cost-climbing-stairs](https://github.com/nikhilsinghal66/LeetCode/tree/master/0746-min-cost-climbing-stairs) |
@@ -286,6 +288,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0079-word-search](https://github.com/nikhilsinghal66/LeetCode/tree/master/0079-word-search) |
 | [0090-subsets-ii](https://github.com/nikhilsinghal66/LeetCode/tree/master/0090-subsets-ii) |
 | [0113-path-sum-ii](https://github.com/nikhilsinghal66/LeetCode/tree/master/0113-path-sum-ii) |
+| [0494-target-sum](https://github.com/nikhilsinghal66/LeetCode/tree/master/0494-target-sum) |
 | [0842-split-array-into-fibonacci-sequence](https://github.com/nikhilsinghal66/LeetCode/tree/master/0842-split-array-into-fibonacci-sequence) |
 ## Simulation
 |  |
@@ -342,6 +345,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0416-partition-equal-subset-sum](https://github.com/nikhilsinghal66/LeetCode/tree/master/0416-partition-equal-subset-sum) |
+| [0494-target-sum](https://github.com/nikhilsinghal66/LeetCode/tree/master/0494-target-sum) |
 | [0518-coin-change-ii](https://github.com/nikhilsinghal66/LeetCode/tree/master/0518-coin-change-ii) |
 ## Complete Knapsack
 |  |
@@ -351,6 +355,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0416-partition-equal-subset-sum](https://github.com/nikhilsinghal66/LeetCode/tree/master/0416-partition-equal-subset-sum) |
+| [0494-target-sum](https://github.com/nikhilsinghal66/LeetCode/tree/master/0494-target-sum) |
 ## Geometry
 |  |
 | ------- |
