@@ -1,22 +1,32 @@
 class Solution {
 public:
     void sortColors(vector<int>& nums) {
-        int n=nums.size();
-        //Optimal Approach...
+        int n =nums.size();
         int zero=0;
-        int two=n-1;
-        int i=0;
-        while(i<=two){
+        int one=0;
+        int two=0;
+        for(int i=0;i<n;i++){
             if(nums[i]==0){
-                swap(nums[zero],nums[i]);
-                i++;
                 zero++;
             }
             else if(nums[i]==1){
-                i++;
+                one++;
             }
             else{
-                swap(nums[i],nums[two]);
+                two++;
+            }
+        }
+        for(int i=0;i<n;i++){
+            if(zero!=0){
+                nums[i]=0;
+                zero--;
+            }
+            else if(one!=0){
+                nums[i]=1;
+                one--;
+            }
+            else{
+                nums[i]=2;
                 two--;
             }
         }
