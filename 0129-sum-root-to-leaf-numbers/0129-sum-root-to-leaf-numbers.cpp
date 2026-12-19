@@ -20,12 +20,8 @@ public:
             total+=tempSum;
             return;
         }
-        if(root->left!=NULL){
-            dfs(tempSum,root->left,total);
-        }
-        if(root->right!=NULL){
-            dfs(tempSum,root->right,total);
-        }
+        dfs(tempSum,root->left,total);
+        dfs(tempSum,root->right,total);
     }
 
     int sumNumbers(TreeNode* root) {
