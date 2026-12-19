@@ -4,29 +4,19 @@ public:
         int n =nums.size();
         int zero=0;
         int one=0;
-        int two=0;
-        for(int i=0;i<n;i++){
+        int two=n-1;
+        int i=0;
+        while(i<=two){
             if(nums[i]==0){
+                swap(nums[i],nums[zero]);
                 zero++;
+                i++;
             }
             else if(nums[i]==1){
-                one++;
+                i++;
             }
             else{
-                two++;
-            }
-        }
-        for(int i=0;i<n;i++){
-            if(zero!=0){
-                nums[i]=0;
-                zero--;
-            }
-            else if(one!=0){
-                nums[i]=1;
-                one--;
-            }
-            else{
-                nums[i]=2;
+                swap(nums[i],nums[two]);
                 two--;
             }
         }
