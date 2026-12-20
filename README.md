@@ -80,6 +80,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Dynamic Programming
 |  |
 | ------- |
+| [0022-generate-parentheses](https://github.com/nikhilsinghal66/LeetCode/tree/master/0022-generate-parentheses) |
 | [0042-trapping-rain-water](https://github.com/nikhilsinghal66/LeetCode/tree/master/0042-trapping-rain-water) |
 | [0053-maximum-subarray](https://github.com/nikhilsinghal66/LeetCode/tree/master/0053-maximum-subarray) |
 | [0062-unique-paths](https://github.com/nikhilsinghal66/LeetCode/tree/master/0062-unique-paths) |
@@ -262,6 +263,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0003-longest-substring-without-repeating-characters](https://github.com/nikhilsinghal66/LeetCode/tree/master/0003-longest-substring-without-repeating-characters) |
 | [0017-letter-combinations-of-a-phone-number](https://github.com/nikhilsinghal66/LeetCode/tree/master/0017-letter-combinations-of-a-phone-number) |
+| [0022-generate-parentheses](https://github.com/nikhilsinghal66/LeetCode/tree/master/0022-generate-parentheses) |
 | [0049-group-anagrams](https://github.com/nikhilsinghal66/LeetCode/tree/master/0049-group-anagrams) |
 | [0079-word-search](https://github.com/nikhilsinghal66/LeetCode/tree/master/0079-word-search) |
 | [0091-decode-ways](https://github.com/nikhilsinghal66/LeetCode/tree/master/0091-decode-ways) |
@@ -340,6 +342,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0017-letter-combinations-of-a-phone-number](https://github.com/nikhilsinghal66/LeetCode/tree/master/0017-letter-combinations-of-a-phone-number) |
+| [0022-generate-parentheses](https://github.com/nikhilsinghal66/LeetCode/tree/master/0022-generate-parentheses) |
 | [0037-sudoku-solver](https://github.com/nikhilsinghal66/LeetCode/tree/master/0037-sudoku-solver) |
 | [0040-combination-sum-ii](https://github.com/nikhilsinghal66/LeetCode/tree/master/0040-combination-sum-ii) |
 | [0046-permutations](https://github.com/nikhilsinghal66/LeetCode/tree/master/0046-permutations) |
@@ -502,4 +505,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0583-delete-operation-for-two-strings](https://github.com/nikhilsinghal66/LeetCode/tree/master/0583-delete-operation-for-two-strings) |
+## Bracket Sequences
+|  |
+| ------- |
+| [0022-generate-parentheses](https://github.com/nikhilsinghal66/LeetCode/tree/master/0022-generate-parentheses) |
 <!---LeetCode Topics End-->
