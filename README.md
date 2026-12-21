@@ -130,6 +130,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0455-assign-cookies](https://github.com/nikhilsinghal66/LeetCode/tree/master/0455-assign-cookies) |
 | [0567-permutation-in-string](https://github.com/nikhilsinghal66/LeetCode/tree/master/0567-permutation-in-string) |
 | [0647-palindromic-substrings](https://github.com/nikhilsinghal66/LeetCode/tree/master/0647-palindromic-substrings) |
+| [0763-partition-labels](https://github.com/nikhilsinghal66/LeetCode/tree/master/0763-partition-labels) |
 | [0876-middle-of-the-linked-list](https://github.com/nikhilsinghal66/LeetCode/tree/master/0876-middle-of-the-linked-list) |
 ## Sorting
 |  |
@@ -230,6 +231,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0560-subarray-sum-equals-k](https://github.com/nikhilsinghal66/LeetCode/tree/master/0560-subarray-sum-equals-k) |
 | [0567-permutation-in-string](https://github.com/nikhilsinghal66/LeetCode/tree/master/0567-permutation-in-string) |
 | [0621-task-scheduler](https://github.com/nikhilsinghal66/LeetCode/tree/master/0621-task-scheduler) |
+| [0763-partition-labels](https://github.com/nikhilsinghal66/LeetCode/tree/master/0763-partition-labels) |
 ## Counting
 |  |
 | ------- |
@@ -273,6 +275,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0567-permutation-in-string](https://github.com/nikhilsinghal66/LeetCode/tree/master/0567-permutation-in-string) |
 | [0583-delete-operation-for-two-strings](https://github.com/nikhilsinghal66/LeetCode/tree/master/0583-delete-operation-for-two-strings) |
 | [0647-palindromic-substrings](https://github.com/nikhilsinghal66/LeetCode/tree/master/0647-palindromic-substrings) |
+| [0763-partition-labels](https://github.com/nikhilsinghal66/LeetCode/tree/master/0763-partition-labels) |
 | [0842-split-array-into-fibonacci-sequence](https://github.com/nikhilsinghal66/LeetCode/tree/master/0842-split-array-into-fibonacci-sequence) |
 | [3499-maximize-active-section-with-trade-i](https://github.com/nikhilsinghal66/LeetCode/tree/master/3499-maximize-active-section-with-trade-i) |
 ## Sliding Window
@@ -338,6 +341,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0452-minimum-number-of-arrows-to-burst-balloons](https://github.com/nikhilsinghal66/LeetCode/tree/master/0452-minimum-number-of-arrows-to-burst-balloons) |
 | [0455-assign-cookies](https://github.com/nikhilsinghal66/LeetCode/tree/master/0455-assign-cookies) |
 | [0621-task-scheduler](https://github.com/nikhilsinghal66/LeetCode/tree/master/0621-task-scheduler) |
+| [0763-partition-labels](https://github.com/nikhilsinghal66/LeetCode/tree/master/0763-partition-labels) |
 ## Backtracking
 |  |
 | ------- |
