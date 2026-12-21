@@ -67,6 +67,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0746-min-cost-climbing-stairs](https://github.com/nikhilsinghal66/LeetCode/tree/master/0746-min-cost-climbing-stairs) |
 | [0853-car-fleet](https://github.com/nikhilsinghal66/LeetCode/tree/master/0853-car-fleet) |
 | [0973-k-closest-points-to-origin](https://github.com/nikhilsinghal66/LeetCode/tree/master/0973-k-closest-points-to-origin) |
+| [1020-number-of-enclaves](https://github.com/nikhilsinghal66/LeetCode/tree/master/1020-number-of-enclaves) |
 | [1091-shortest-path-in-binary-matrix](https://github.com/nikhilsinghal66/LeetCode/tree/master/1091-shortest-path-in-binary-matrix) |
 | [1110-delete-nodes-and-return-forest](https://github.com/nikhilsinghal66/LeetCode/tree/master/1110-delete-nodes-and-return-forest) |
 | [1162-as-far-from-land-as-possible](https://github.com/nikhilsinghal66/LeetCode/tree/master/1162-as-far-from-land-as-possible) |
@@ -186,6 +187,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0417-pacific-atlantic-water-flow](https://github.com/nikhilsinghal66/LeetCode/tree/master/0417-pacific-atlantic-water-flow) |
 | [0542-01-matrix](https://github.com/nikhilsinghal66/LeetCode/tree/master/0542-01-matrix) |
 | [0695-max-area-of-island](https://github.com/nikhilsinghal66/LeetCode/tree/master/0695-max-area-of-island) |
+| [1020-number-of-enclaves](https://github.com/nikhilsinghal66/LeetCode/tree/master/1020-number-of-enclaves) |
 | [1091-shortest-path-in-binary-matrix](https://github.com/nikhilsinghal66/LeetCode/tree/master/1091-shortest-path-in-binary-matrix) |
 | [1162-as-far-from-land-as-possible](https://github.com/nikhilsinghal66/LeetCode/tree/master/1162-as-far-from-land-as-possible) |
 | [1260-shift-2d-grid](https://github.com/nikhilsinghal66/LeetCode/tree/master/1260-shift-2d-grid) |
@@ -345,6 +347,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0785-is-graph-bipartite](https://github.com/nikhilsinghal66/LeetCode/tree/master/0785-is-graph-bipartite) |
 | [0787-cheapest-flights-within-k-stops](https://github.com/nikhilsinghal66/LeetCode/tree/master/0787-cheapest-flights-within-k-stops) |
 | [0841-keys-and-rooms](https://github.com/nikhilsinghal66/LeetCode/tree/master/0841-keys-and-rooms) |
+| [1020-number-of-enclaves](https://github.com/nikhilsinghal66/LeetCode/tree/master/1020-number-of-enclaves) |
 | [1091-shortest-path-in-binary-matrix](https://github.com/nikhilsinghal66/LeetCode/tree/master/1091-shortest-path-in-binary-matrix) |
 | [1162-as-far-from-land-as-possible](https://github.com/nikhilsinghal66/LeetCode/tree/master/1162-as-far-from-land-as-possible) |
 ## Greedy
@@ -394,6 +397,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0785-is-graph-bipartite](https://github.com/nikhilsinghal66/LeetCode/tree/master/0785-is-graph-bipartite) |
 | [0787-cheapest-flights-within-k-stops](https://github.com/nikhilsinghal66/LeetCode/tree/master/0787-cheapest-flights-within-k-stops) |
 | [0841-keys-and-rooms](https://github.com/nikhilsinghal66/LeetCode/tree/master/0841-keys-and-rooms) |
+| [1020-number-of-enclaves](https://github.com/nikhilsinghal66/LeetCode/tree/master/1020-number-of-enclaves) |
 | [1110-delete-nodes-and-return-forest](https://github.com/nikhilsinghal66/LeetCode/tree/master/1110-delete-nodes-and-return-forest) |
 ## Graph Theory
 |  |
@@ -421,6 +425,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0547-number-of-provinces](https://github.com/nikhilsinghal66/LeetCode/tree/master/0547-number-of-provinces) |
 | [0695-max-area-of-island](https://github.com/nikhilsinghal66/LeetCode/tree/master/0695-max-area-of-island) |
 | [0785-is-graph-bipartite](https://github.com/nikhilsinghal66/LeetCode/tree/master/0785-is-graph-bipartite) |
+| [1020-number-of-enclaves](https://github.com/nikhilsinghal66/LeetCode/tree/master/1020-number-of-enclaves) |
 | [1584-min-cost-to-connect-all-points](https://github.com/nikhilsinghal66/LeetCode/tree/master/1584-min-cost-to-connect-all-points) |
 ## Enumeration
 |  |
