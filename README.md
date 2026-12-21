@@ -66,6 +66,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0746-min-cost-climbing-stairs](https://github.com/nikhilsinghal66/LeetCode/tree/master/0746-min-cost-climbing-stairs) |
 | [0973-k-closest-points-to-origin](https://github.com/nikhilsinghal66/LeetCode/tree/master/0973-k-closest-points-to-origin) |
 | [1091-shortest-path-in-binary-matrix](https://github.com/nikhilsinghal66/LeetCode/tree/master/1091-shortest-path-in-binary-matrix) |
+| [1110-delete-nodes-and-return-forest](https://github.com/nikhilsinghal66/LeetCode/tree/master/1110-delete-nodes-and-return-forest) |
 | [1260-shift-2d-grid](https://github.com/nikhilsinghal66/LeetCode/tree/master/1260-shift-2d-grid) |
 | [1584-min-cost-to-connect-all-points](https://github.com/nikhilsinghal66/LeetCode/tree/master/1584-min-cost-to-connect-all-points) |
 | [1752-check-if-array-is-sorted-and-rotated](https://github.com/nikhilsinghal66/LeetCode/tree/master/1752-check-if-array-is-sorted-and-rotated) |
@@ -232,6 +233,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0567-permutation-in-string](https://github.com/nikhilsinghal66/LeetCode/tree/master/0567-permutation-in-string) |
 | [0621-task-scheduler](https://github.com/nikhilsinghal66/LeetCode/tree/master/0621-task-scheduler) |
 | [0763-partition-labels](https://github.com/nikhilsinghal66/LeetCode/tree/master/0763-partition-labels) |
+| [1110-delete-nodes-and-return-forest](https://github.com/nikhilsinghal66/LeetCode/tree/master/1110-delete-nodes-and-return-forest) |
 ## Counting
 |  |
 | ------- |
@@ -378,6 +380,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0743-network-delay-time](https://github.com/nikhilsinghal66/LeetCode/tree/master/0743-network-delay-time) |
 | [0785-is-graph-bipartite](https://github.com/nikhilsinghal66/LeetCode/tree/master/0785-is-graph-bipartite) |
 | [0787-cheapest-flights-within-k-stops](https://github.com/nikhilsinghal66/LeetCode/tree/master/0787-cheapest-flights-within-k-stops) |
+| [1110-delete-nodes-and-return-forest](https://github.com/nikhilsinghal66/LeetCode/tree/master/1110-delete-nodes-and-return-forest) |
 ## Graph Theory
 |  |
 | ------- |
@@ -461,6 +464,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0129-sum-root-to-leaf-numbers](https://github.com/nikhilsinghal66/LeetCode/tree/master/0129-sum-root-to-leaf-numbers) |
 | [0437-path-sum-iii](https://github.com/nikhilsinghal66/LeetCode/tree/master/0437-path-sum-iii) |
 | [0450-delete-node-in-a-bst](https://github.com/nikhilsinghal66/LeetCode/tree/master/0450-delete-node-in-a-bst) |
+| [1110-delete-nodes-and-return-forest](https://github.com/nikhilsinghal66/LeetCode/tree/master/1110-delete-nodes-and-return-forest) |
 ## Binary Tree
 |  |
 | ------- |
@@ -468,6 +472,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0129-sum-root-to-leaf-numbers](https://github.com/nikhilsinghal66/LeetCode/tree/master/0129-sum-root-to-leaf-numbers) |
 | [0437-path-sum-iii](https://github.com/nikhilsinghal66/LeetCode/tree/master/0437-path-sum-iii) |
 | [0450-delete-node-in-a-bst](https://github.com/nikhilsinghal66/LeetCode/tree/master/0450-delete-node-in-a-bst) |
+| [1110-delete-nodes-and-return-forest](https://github.com/nikhilsinghal66/LeetCode/tree/master/1110-delete-nodes-and-return-forest) |
 ## Binary Search Tree
 |  |
 | ------- |
