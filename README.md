@@ -48,6 +48,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0283-move-zeroes](https://github.com/nikhilsinghal66/LeetCode/tree/master/0283-move-zeroes) |
 | [0287-find-the-duplicate-number](https://github.com/nikhilsinghal66/LeetCode/tree/master/0287-find-the-duplicate-number) |
 | [0322-coin-change](https://github.com/nikhilsinghal66/LeetCode/tree/master/0322-coin-change) |
+| [0399-evaluate-division](https://github.com/nikhilsinghal66/LeetCode/tree/master/0399-evaluate-division) |
 | [0416-partition-equal-subset-sum](https://github.com/nikhilsinghal66/LeetCode/tree/master/0416-partition-equal-subset-sum) |
 | [0417-pacific-atlantic-water-flow](https://github.com/nikhilsinghal66/LeetCode/tree/master/0417-pacific-atlantic-water-flow) |
 | [0435-non-overlapping-intervals](https://github.com/nikhilsinghal66/LeetCode/tree/master/0435-non-overlapping-intervals) |
@@ -274,6 +275,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0079-word-search](https://github.com/nikhilsinghal66/LeetCode/tree/master/0079-word-search) |
 | [0091-decode-ways](https://github.com/nikhilsinghal66/LeetCode/tree/master/0091-decode-ways) |
 | [0299-bulls-and-cows](https://github.com/nikhilsinghal66/LeetCode/tree/master/0299-bulls-and-cows) |
+| [0399-evaluate-division](https://github.com/nikhilsinghal66/LeetCode/tree/master/0399-evaluate-division) |
 | [0424-longest-repeating-character-replacement](https://github.com/nikhilsinghal66/LeetCode/tree/master/0424-longest-repeating-character-replacement) |
 | [0438-find-all-anagrams-in-a-string](https://github.com/nikhilsinghal66/LeetCode/tree/master/0438-find-all-anagrams-in-a-string) |
 | [0567-permutation-in-string](https://github.com/nikhilsinghal66/LeetCode/tree/master/0567-permutation-in-string) |
@@ -331,6 +333,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0207-course-schedule](https://github.com/nikhilsinghal66/LeetCode/tree/master/0207-course-schedule) |
 | [0210-course-schedule-ii](https://github.com/nikhilsinghal66/LeetCode/tree/master/0210-course-schedule-ii) |
 | [0322-coin-change](https://github.com/nikhilsinghal66/LeetCode/tree/master/0322-coin-change) |
+| [0399-evaluate-division](https://github.com/nikhilsinghal66/LeetCode/tree/master/0399-evaluate-division) |
 | [0417-pacific-atlantic-water-flow](https://github.com/nikhilsinghal66/LeetCode/tree/master/0417-pacific-atlantic-water-flow) |
 | [0542-01-matrix](https://github.com/nikhilsinghal66/LeetCode/tree/master/0542-01-matrix) |
 | [0547-number-of-provinces](https://github.com/nikhilsinghal66/LeetCode/tree/master/0547-number-of-provinces) |
@@ -377,6 +380,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0200-number-of-islands](https://github.com/nikhilsinghal66/LeetCode/tree/master/0200-number-of-islands) |
 | [0207-course-schedule](https://github.com/nikhilsinghal66/LeetCode/tree/master/0207-course-schedule) |
 | [0210-course-schedule-ii](https://github.com/nikhilsinghal66/LeetCode/tree/master/0210-course-schedule-ii) |
+| [0399-evaluate-division](https://github.com/nikhilsinghal66/LeetCode/tree/master/0399-evaluate-division) |
 | [0417-pacific-atlantic-water-flow](https://github.com/nikhilsinghal66/LeetCode/tree/master/0417-pacific-atlantic-water-flow) |
 | [0437-path-sum-iii](https://github.com/nikhilsinghal66/LeetCode/tree/master/0437-path-sum-iii) |
 | [0547-number-of-provinces](https://github.com/nikhilsinghal66/LeetCode/tree/master/0547-number-of-provinces) |
@@ -390,6 +394,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0207-course-schedule](https://github.com/nikhilsinghal66/LeetCode/tree/master/0207-course-schedule) |
 | [0210-course-schedule-ii](https://github.com/nikhilsinghal66/LeetCode/tree/master/0210-course-schedule-ii) |
+| [0399-evaluate-division](https://github.com/nikhilsinghal66/LeetCode/tree/master/0399-evaluate-division) |
 | [0547-number-of-provinces](https://github.com/nikhilsinghal66/LeetCode/tree/master/0547-number-of-provinces) |
 | [0743-network-delay-time](https://github.com/nikhilsinghal66/LeetCode/tree/master/0743-network-delay-time) |
 | [0785-is-graph-bipartite](https://github.com/nikhilsinghal66/LeetCode/tree/master/0785-is-graph-bipartite) |
@@ -405,6 +410,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0130-surrounded-regions](https://github.com/nikhilsinghal66/LeetCode/tree/master/0130-surrounded-regions) |
 | [0200-number-of-islands](https://github.com/nikhilsinghal66/LeetCode/tree/master/0200-number-of-islands) |
+| [0399-evaluate-division](https://github.com/nikhilsinghal66/LeetCode/tree/master/0399-evaluate-division) |
 | [0547-number-of-provinces](https://github.com/nikhilsinghal66/LeetCode/tree/master/0547-number-of-provinces) |
 | [0695-max-area-of-island](https://github.com/nikhilsinghal66/LeetCode/tree/master/0695-max-area-of-island) |
 | [0785-is-graph-bipartite](https://github.com/nikhilsinghal66/LeetCode/tree/master/0785-is-graph-bipartite) |
@@ -496,6 +502,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Shortest Path
 |  |
 | ------- |
+| [0399-evaluate-division](https://github.com/nikhilsinghal66/LeetCode/tree/master/0399-evaluate-division) |
 | [0743-network-delay-time](https://github.com/nikhilsinghal66/LeetCode/tree/master/0743-network-delay-time) |
 | [0787-cheapest-flights-within-k-stops](https://github.com/nikhilsinghal66/LeetCode/tree/master/0787-cheapest-flights-within-k-stops) |
 ## Dijkstra's Algorithm
@@ -534,4 +541,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0287-find-the-duplicate-number](https://github.com/nikhilsinghal66/LeetCode/tree/master/0287-find-the-duplicate-number) |
+## Bellman–Ford Algorithm
+|  |
+| ------- |
+| [0399-evaluate-division](https://github.com/nikhilsinghal66/LeetCode/tree/master/0399-evaluate-division) |
+## Floyd–Warshall Algorithm
+|  |
+| ------- |
+| [0399-evaluate-division](https://github.com/nikhilsinghal66/LeetCode/tree/master/0399-evaluate-division) |
 <!---LeetCode Topics End-->
