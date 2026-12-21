@@ -1,23 +1,25 @@
 class Solution {
 public:
     vector<vector<int>> merge(vector<vector<int>>& intervals) {
-        int n=intervals.size();
+        int n = intervals.size();
         sort(intervals.begin(),intervals.end());
-        vector<int> temp=intervals[0];
+        int start=intervals[0][0];
+        int end=intervals[0][1];
         vector<vector<int>> ans;
         for(int i=1;i<n;i++){
-            int a1=intervals[i][0];
-            int a2=intervals[i][1];
-            if(a1<=temp[1]){
-                temp[0]=min(temp[0],a1);
-                temp[1]=max(temp[1],a2);
+            int a=intervals[i][0];
+            int b=intervals[i][1];
+            if(a<=end){
+                start=min(start,a);
+                end=max(end,b);
             }
             else{
-                ans.push_back(temp);
-                temp=intervals[i];
+                ans.push_back({start,end});
+                start=a;
+                end=b;
             }
         }
-        ans.push_back(temp);
+        ans.push_back({start,end});
         return ans;
     }
 };
