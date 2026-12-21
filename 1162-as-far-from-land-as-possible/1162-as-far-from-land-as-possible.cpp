@@ -1,5 +1,7 @@
 class Solution {
 public:
+    vector<int> delrow={-1,0,1,0};
+    vector<int> delcol={0,1,0,-1};
     int maxDistance(vector<vector<int>>& grid) {
         int n = grid.size();
         int m = grid[0].size();
@@ -22,8 +24,6 @@ public:
             int row=it.second.first;
             int col=it.second.second;
             ans=max(ans,dist);
-            vector<int> delrow={-1,0,1,0};
-            vector<int> delcol={0,1,0,-1};
             for(int i=0;i<4;i++){
                 int nrow=row+delrow[i];
                 int ncol=col+delcol[i];
