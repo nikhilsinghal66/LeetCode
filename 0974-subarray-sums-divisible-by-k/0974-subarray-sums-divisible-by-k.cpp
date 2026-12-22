@@ -2,7 +2,6 @@ class Solution {
 public:
     int subarraysDivByK(vector<int>& nums, int k) {
         int n = nums.size();
-        int l=0;
         int sum=0;
         int ans=0;
         unordered_map<int,int> mpp;
