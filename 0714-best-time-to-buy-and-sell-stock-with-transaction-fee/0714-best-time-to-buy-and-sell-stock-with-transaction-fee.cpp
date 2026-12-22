@@ -13,7 +13,7 @@ public:
             int notbuy=f(prices,index+1,1,fee,dp);
             buy=max(buyStock,notbuy);
         }
-        int sell=0;
+        int sell=INT_MIN;
         if(buySell==0){
             int sellStock=prices[index]-fee+f(prices,index+1,1,fee,dp);
             int notSell=f(prices,index+1,0,fee,dp);
