@@ -70,6 +70,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0853-car-fleet](https://github.com/nikhilsinghal66/LeetCode/tree/master/0853-car-fleet) |
 | [0931-minimum-falling-path-sum](https://github.com/nikhilsinghal66/LeetCode/tree/master/0931-minimum-falling-path-sum) |
 | [0973-k-closest-points-to-origin](https://github.com/nikhilsinghal66/LeetCode/tree/master/0973-k-closest-points-to-origin) |
+| [0974-subarray-sums-divisible-by-k](https://github.com/nikhilsinghal66/LeetCode/tree/master/0974-subarray-sums-divisible-by-k) |
 | [1020-number-of-enclaves](https://github.com/nikhilsinghal66/LeetCode/tree/master/1020-number-of-enclaves) |
 | [1091-shortest-path-in-binary-matrix](https://github.com/nikhilsinghal66/LeetCode/tree/master/1091-shortest-path-in-binary-matrix) |
 | [1110-delete-nodes-and-return-forest](https://github.com/nikhilsinghal66/LeetCode/tree/master/1110-delete-nodes-and-return-forest) |
@@ -249,6 +250,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0567-permutation-in-string](https://github.com/nikhilsinghal66/LeetCode/tree/master/0567-permutation-in-string) |
 | [0621-task-scheduler](https://github.com/nikhilsinghal66/LeetCode/tree/master/0621-task-scheduler) |
 | [0763-partition-labels](https://github.com/nikhilsinghal66/LeetCode/tree/master/0763-partition-labels) |
+| [0974-subarray-sums-divisible-by-k](https://github.com/nikhilsinghal66/LeetCode/tree/master/0974-subarray-sums-divisible-by-k) |
 | [1110-delete-nodes-and-return-forest](https://github.com/nikhilsinghal66/LeetCode/tree/master/1110-delete-nodes-and-return-forest) |
 ## Counting
 |  |
@@ -491,6 +493,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0238-product-of-array-except-self](https://github.com/nikhilsinghal66/LeetCode/tree/master/0238-product-of-array-except-self) |
 | [0560-subarray-sum-equals-k](https://github.com/nikhilsinghal66/LeetCode/tree/master/0560-subarray-sum-equals-k) |
+| [0974-subarray-sums-divisible-by-k](https://github.com/nikhilsinghal66/LeetCode/tree/master/0974-subarray-sums-divisible-by-k) |
 ## Tree
 |  |
 | ------- |
