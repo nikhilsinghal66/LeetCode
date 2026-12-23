@@ -602,4 +602,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0399-evaluate-division](https://github.com/nikhilsinghal66/LeetCode/tree/master/0399-evaluate-division) |
+## Boyer–Moore Majority Vote Algorithm
+|  |
+| ------- |
+| [0229-majority-element-ii](https://github.com/nikhilsinghal66/LeetCode/tree/master/0229-majority-element-ii) |
 <!---LeetCode Topics End-->
