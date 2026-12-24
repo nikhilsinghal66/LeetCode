@@ -185,6 +185,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0070-climbing-stairs](https://github.com/nikhilsinghal66/LeetCode/tree/master/0070-climbing-stairs) |
 | [0150-evaluate-reverse-polish-notation](https://github.com/nikhilsinghal66/LeetCode/tree/master/0150-evaluate-reverse-polish-notation) |
 | [0189-rotate-array](https://github.com/nikhilsinghal66/LeetCode/tree/master/0189-rotate-array) |
+| [0319-bulb-switcher](https://github.com/nikhilsinghal66/LeetCode/tree/master/0319-bulb-switcher) |
 | [0973-k-closest-points-to-origin](https://github.com/nikhilsinghal66/LeetCode/tree/master/0973-k-closest-points-to-origin) |
 | [1137-n-th-tribonacci-number](https://github.com/nikhilsinghal66/LeetCode/tree/master/1137-n-th-tribonacci-number) |
 ## Matrix
@@ -631,4 +632,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0802-find-eventual-safe-states](https://github.com/nikhilsinghal66/LeetCode/tree/master/0802-find-eventual-safe-states) |
+## Brainteaser
+|  |
+| ------- |
+| [0319-bulb-switcher](https://github.com/nikhilsinghal66/LeetCode/tree/master/0319-bulb-switcher) |
 <!---LeetCode Topics End-->
