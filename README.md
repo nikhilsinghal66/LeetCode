@@ -44,6 +44,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0200-number-of-islands](https://github.com/nikhilsinghal66/LeetCode/tree/master/0200-number-of-islands) |
 | [0209-minimum-size-subarray-sum](https://github.com/nikhilsinghal66/LeetCode/tree/master/0209-minimum-size-subarray-sum) |
 | [0213-house-robber-ii](https://github.com/nikhilsinghal66/LeetCode/tree/master/0213-house-robber-ii) |
+| [0216-combination-sum-iii](https://github.com/nikhilsinghal66/LeetCode/tree/master/0216-combination-sum-iii) |
 | [0221-maximal-square](https://github.com/nikhilsinghal66/LeetCode/tree/master/0221-maximal-square) |
 | [0229-majority-element-ii](https://github.com/nikhilsinghal66/LeetCode/tree/master/0229-majority-element-ii) |
 | [0238-product-of-array-except-self](https://github.com/nikhilsinghal66/LeetCode/tree/master/0238-product-of-array-except-self) |
@@ -426,6 +427,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0079-word-search](https://github.com/nikhilsinghal66/LeetCode/tree/master/0079-word-search) |
 | [0090-subsets-ii](https://github.com/nikhilsinghal66/LeetCode/tree/master/0090-subsets-ii) |
 | [0113-path-sum-ii](https://github.com/nikhilsinghal66/LeetCode/tree/master/0113-path-sum-ii) |
+| [0216-combination-sum-iii](https://github.com/nikhilsinghal66/LeetCode/tree/master/0216-combination-sum-iii) |
 | [0494-target-sum](https://github.com/nikhilsinghal66/LeetCode/tree/master/0494-target-sum) |
 | [0842-split-array-into-fibonacci-sequence](https://github.com/nikhilsinghal66/LeetCode/tree/master/0842-split-array-into-fibonacci-sequence) |
 ## Simulation
